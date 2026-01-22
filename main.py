@@ -381,3 +381,4 @@ def main():
 if __name__ == "__main__":
     # 运行主函数
     main()
+    print("check!")
